@@ -1,0 +1,108 @@
+{
+  "intercityOptions": [
+    {
+      "id": "train_sleeper",
+      "mode": "Train",
+      "name": "Sleeper / Second Sitting (SL / 2S)",
+      "minRatePerKm": 0.4,
+      "maxRatePerKm": 0.8,
+      "avgSpeedKmph": 55,
+      "bookingLabel": "Book on IRCTC",
+      "bookingUrl": "https://www.irctc.co.in/nget/train-search"
+    },
+    {
+      "id": "bus_ordinary",
+      "mode": "Bus",
+      "name": "Ordinary / Express Bus (KSRTC)",
+      "minRatePerKm": 1.2,
+      "maxRatePerKm": 2.0,
+      "avgSpeedKmph": 42,
+      "bookingLabel": "Book on KSRTC",
+      "bookingUrl": "https://ksrtc.in/"
+    },
+    {
+      "id": "train_ac",
+      "mode": "Train",
+      "name": "AC Chair Car / 3AC Train",
+      "minRatePerKm": 1.2,
+      "maxRatePerKm": 2.2,
+      "avgSpeedKmph": 60,
+      "bookingLabel": "Book on IRCTC",
+      "bookingUrl": "https://www.irctc.co.in/nget/train-search"
+    },
+    {
+      "id": "bus_ac",
+      "mode": "Bus",
+      "name": "AC / Volvo Sleeper Bus",
+      "minRatePerKm": 2.5,
+      "maxRatePerKm": 4.5,
+      "avgSpeedKmph": 48,
+      "bookingLabel": "Book on RedBus",
+      "bookingUrl": "https://www.redbus.in/"
+    }
+  ],
+  "localRides": [
+    {
+      "id": "bike_taxi",
+      "name": "Bike Taxi (Rapido / Ola Bike)",
+      "minRatePerKm": 6,
+      "maxRatePerKm": 10,
+      "peoplePerRide": 1,
+      "bookingLabel": "Rapido",
+      "bookingUrl": "https://www.rapido.bike/"
+    },
+    {
+      "id": "auto",
+      "name": "Auto-Rickshaw",
+      "minRatePerKm": 14,
+      "maxRatePerKm": 22,
+      "peoplePerRide": 3,
+      "bookingLabel": "Ola Auto",
+      "bookingUrl": "https://www.olacabs.com/"
+    },
+    {
+      "id": "cab",
+      "name": "Cab / Taxi (Uber / Ola)",
+      "minRatePerKm": 12,
+      "maxRatePerKm": 20,
+      "peoplePerRide": 4,
+      "bookingLabel": "Uber India",
+      "bookingUrl": "https://www.uber.com/in/en/"
+    }
+  ],
+  "rentals": [
+    {
+      "id": "scooter",
+      "name": "Scooter (Activa / Jupiter)",
+      "dailyRateMin": 400,
+      "dailyRateMax": 600,
+      "defaultDailyRate": 500,
+      "mileageKmPerL": 45,
+      "seats": 2,
+      "bookingLabel": "Royal Brothers",
+      "bookingUrl": "https://www.royalbrothers.com/"
+    },
+    {
+      "id": "bike",
+      "name": "Motorbike (Pulsar / Royal Enfield)",
+      "dailyRateMin": 800,
+      "dailyRateMax": 1500,
+      "defaultDailyRate": 1100,
+      "mileageKmPerL": 35,
+      "seats": 2,
+      "bookingLabel": "Royal Brothers",
+      "bookingUrl": "https://www.royalbrothers.com/"
+    },
+    {
+      "id": "car",
+      "name": "Self-Drive Car (Hatchback / SUV)",
+      "dailyRateMin": 1800,
+      "dailyRateMax": 3500,
+      "defaultDailyRate": 2400,
+      "mileageKmPerL": 15,
+      "seats": 5,
+      "bookingLabel": "Zoomcar",
+      "bookingUrl": "https://www.zoomcar.com/"
+    }
+  ]
+}

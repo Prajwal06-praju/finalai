@@ -1,0 +1,31 @@
+{
+  "stayBands": {
+    "Budget": { "min": 600, "max": 1500, "default": 1050 },
+    "Standard": { "min": 1500, "max": 4000, "default": 2750 },
+    "Luxury": { "min": 4000, "max": 12000, "default": 8000 }
+  },
+  "foodPerPersonPerDay": {
+    "Budget": 400,
+    "Standard": 800,
+    "Luxury": 2000
+  },
+  "entryTicketsPerPersonPerDay": {
+    "Budget": 100,
+    "Standard": 250,
+    "Luxury": 600
+  },
+  "vehicleDefaults": {
+    "carMileageKmPerL": 15,
+    "bikeMileageKmPerL": 40,
+    "petrolPricePerL": 102,
+    "carTollPerKm": 1.5,
+    "bikeTollPerKm": 0,
+    "carSeats": 5,
+    "bikeSeats": 2
+  },
+  "localKmPerDay": {
+    "ownVehicle": 40,
+    "publicTransport": 20
+  },
+  "miscellaneousPercentage": 10
+}

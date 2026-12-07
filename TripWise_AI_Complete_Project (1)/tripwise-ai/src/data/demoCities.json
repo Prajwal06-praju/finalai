@@ -1,0 +1,48 @@
+{
+  "cities": [
+    { "name": "Bengaluru, Karnataka, India", "shortName": "Bengaluru", "lat": 12.9716, "lng": 77.5946 },
+    { "name": "Tumakuru (Tumkur), Karnataka, India", "shortName": "Tumkur", "lat": 13.3379, "lng": 77.1173 },
+    { "name": "Chikmagalur, Karnataka, India", "shortName": "Chikmagalur", "lat": 13.3161, "lng": 75.7720 },
+    { "name": "Madikeri (Coorg), Karnataka, India", "shortName": "Coorg", "lat": 12.4244, "lng": 75.7382 },
+    { "name": "Mysuru, Karnataka, India", "shortName": "Mysuru", "lat": 12.2958, "lng": 76.6394 },
+    { "name": "Hampi, Karnataka, India", "shortName": "Hampi", "lat": 15.3350, "lng": 76.4600 },
+    { "name": "Mangaluru, Karnataka, India", "shortName": "Mangaluru", "lat": 12.9141, "lng": 74.8560 },
+    { "name": "Udupi, Karnataka, India", "shortName": "Udupi", "lat": 13.3409, "lng": 74.7421 },
+    { "name": "Gokarna, Karnataka, India", "shortName": "Gokarna", "lat": 14.5479, "lng": 74.3188 },
+    { "name": "Panaji, Goa, India", "shortName": "Goa", "lat": 15.4909, "lng": 73.8278 },
+    { "name": "Ooty, Tamil Nadu, India", "shortName": "Ooty", "lat": 11.4102, "lng": 76.6950 },
+    { "name": "Kodaikanal, Tamil Nadu, India", "shortName": "Kodaikanal", "lat": 10.2381, "lng": 77.4892 },
+    { "name": "Chennai, Tamil Nadu, India", "shortName": "Chennai", "lat": 13.0827, "lng": 80.2707 },
+    { "name": "Munnar, Kerala, India", "shortName": "Munnar", "lat": 10.0889, "lng": 77.0595 },
+    { "name": "Kochi, Kerala, India", "shortName": "Kochi", "lat": 9.9312, "lng": 76.2673 },
+    { "name": "Hyderabad, Telangana, India", "shortName": "Hyderabad", "lat": 17.3850, "lng": 78.4867 },
+    { "name": "Mumbai, Maharashtra, India", "shortName": "Mumbai", "lat": 19.0760, "lng": 72.8777 },
+    { "name": "Pune, Maharashtra, India", "shortName": "Pune", "lat": 18.5204, "lng": 73.8567 },
+    { "name": "Jaipur, Rajasthan, India", "shortName": "Jaipur", "lat": 26.9124, "lng": 75.7873 },
+    { "name": "New Delhi, Delhi, India", "shortName": "New Delhi", "lat": 28.6139, "lng": 77.2090 }
+  ],
+  "samplePlacesByDestination": {
+    "Chikmagalur": [
+      { "name": "Mullayanagiri Peak", "category": "Adventure", "popular": true, "lat": 13.3909, "lng": 75.7213, "address": "Baba Budangiri Range, Chikmagalur", "wikiTitle": "Mullayanagiri" },
+      { "name": "Baba Budangiri", "category": "Nature", "popular": true, "lat": 13.4383, "lng": 75.7445, "address": "Chikmagalur, Karnataka", "wikiTitle": "Baba Budangiri" },
+      { "name": "Hebbe Falls", "category": "Nature", "popular": true, "lat": 13.5419, "lng": 75.7250, "address": "Kemmangundi, Chikmagalur", "wikiTitle": "Hebbe Falls" },
+      { "name": "Hirekolale Lake", "category": "Nature", "popular": false, "lat": 13.3204, "lng": 75.7192, "address": "Hirekolale, Chikmagalur", "wikiTitle": "" },
+      { "name": "Coffee Museum Chikmagalur", "category": "Historical", "popular": false, "lat": 13.3282, "lng": 75.7830, "address": "Dasarahalli, Chikmagalur", "wikiTitle": "" },
+      { "name": "Belavadi Veeranarayana Temple", "category": "Temples", "popular": true, "lat": 13.2856, "lng": 76.0002, "address": "Belavadi, Chikmagalur", "wikiTitle": "Veeranarayana Temple, Belavadi" }
+    ],
+    "Coorg": [
+      { "name": "Abbey Falls", "category": "Nature", "popular": true, "lat": 12.4567, "lng": 75.7165, "address": "Hebbettageri, Madikeri", "wikiTitle": "Abbey Falls" },
+      { "name": "Raja's Seat", "category": "Nature", "popular": true, "lat": 12.4150, "lng": 75.7366, "address": "Stuart Hill, Madikeri", "wikiTitle": "Raja's Seat" },
+      { "name": "Madikeri Fort", "category": "Historical", "popular": true, "lat": 12.4208, "lng": 75.7400, "address": "Madikeri, Kodagu", "wikiTitle": "Madikeri Fort" },
+      { "name": "Omkareshwara Temple", "category": "Temples", "popular": true, "lat": 12.4216, "lng": 75.7433, "address": "Madikeri, Kodagu", "wikiTitle": "Omkareshwara Temple, Madikeri" },
+      { "name": "Mandalpatti Viewpoint", "category": "Adventure", "popular": false, "lat": 12.5367, "lng": 75.7022, "address": "Pushpagiri Forest, Coorg", "wikiTitle": "" }
+    ],
+    "Mysuru": [
+      { "name": "Mysore Palace", "category": "Historical", "popular": true, "lat": 12.3052, "lng": 76.6552, "address": "Sayyaji Rao Rd, Mysuru", "wikiTitle": "Mysore Palace" },
+      { "name": "Chamundeshwari Temple", "category": "Temples", "popular": true, "lat": 12.2725, "lng": 76.6708, "address": "Chamundi Hill, Mysuru", "wikiTitle": "Chamundeshwari Temple" },
+      { "name": "Mysore Zoo", "category": "Nature", "popular": true, "lat": 12.3022, "lng": 76.6639, "address": "Indira Nagar, Mysuru", "wikiTitle": "Mysore Zoo" },
+      { "name": "Brindavan Gardens", "category": "Nature", "popular": true, "lat": 12.4217, "lng": 76.5728, "address": "KRS Dam, Mandya", "wikiTitle": "Brindavan Gardens" },
+      { "name": "St. Philomena's Cathedral", "category": "Historical", "popular": true, "lat": 12.3210, "lng": 76.6582, "address": "Lashkar Mohalla, Mysuru", "wikiTitle": "St. Philomena's Cathedral, Mysore" }
+    ]
+  }
+}

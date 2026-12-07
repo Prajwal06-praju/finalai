@@ -1,0 +1,236 @@
+[
+  {
+    "id": "chikmagalur-coffee-hills",
+    "title": "Chikmagalur Coffee & Misty Peaks",
+    "destination": {
+      "name": "Chikmagalur, Karnataka",
+      "lat": 13.3161,
+      "lng": 75.772
+    },
+    "days": 3,
+    "budgetLevel": "Budget",
+    "tagline": "Mullayanagiri sunrise, coffee estates, and Baba Budangiri waterfalls.",
+    "highlights": ["Mullayanagiri Peak", "Hebbe Falls", "Coffee Museum", "Hirekolale Lake"],
+    "dayPlans": [
+      {
+        "day": 1,
+        "title": "Arrival & Town Exploration",
+        "morning": "Arrive in Chikmagalur, check in to a homestay, and visit the Coffee Museum.",
+        "afternoon": "Explore Mahatma Gandhi Park and enjoy local Malnad lunch.",
+        "evening": "Sunset walk at Hirekolale Lake with views of the Western Ghats.",
+        "tip": "Carry a light jacket as evenings get cool in the hills."
+      },
+      {
+        "day": 2,
+        "title": "Peaks & Waterfalls",
+        "morning": "Early morning drive to Mullayanagiri, Karnataka's highest peak.",
+        "afternoon": "Visit Baba Budangiri and Jhari Falls (Buttermilk Falls).",
+        "evening": "Relax at a local coffee estate and taste fresh filter coffee.",
+        "tip": "Start before 6:30 AM to beat weekend traffic near Mullayanagiri."
+      },
+      {
+        "day": 3,
+        "title": "Temples & Departure",
+        "morning": "Visit Belavadi or Amruteshwara Temple on the return route.",
+        "afternoon": "Pick up freshly roasted Chikmagalur coffee powder and head home.",
+        "evening": "Return journey.",
+        "tip": "Keep offline maps downloaded as mountain roads have patchy signal."
+      }
+    ]
+  },
+  {
+    "id": "coorg-scotland-of-india",
+    "title": "Coorg (Madikeri) Abbey Falls & Dubare",
+    "destination": {
+      "name": "Madikeri, Coorg, Karnataka",
+      "lat": 12.4244,
+      "lng": 75.7382
+    },
+    "days": 3,
+    "budgetLevel": "Standard",
+    "tagline": "Misty spice plantations, elephant camp, and Raja's Seat sunset.",
+    "highlights": ["Abbey Falls", "Raja's Seat", "Dubare Elephant Camp", "Mandalpatti"],
+    "dayPlans": [
+      {
+        "day": 1,
+        "title": "Madikeri Heritage & Sunset",
+        "morning": "Check in and visit Madikeri Fort and Omkareshwara Temple.",
+        "afternoon": "Lunch at a Kodava kitchen and visit Abbey Falls.",
+        "evening": "Watch the sunset from Raja's Seat garden.",
+        "tip": "Book Mandalpatti jeep rides at the local stand early."
+      },
+      {
+        "day": 2,
+        "title": "Kushalnagar & Riverbanks",
+        "morning": "Visit Dubare Elephant Camp by 9:00 AM for river-crossing and bathing.",
+        "afternoon": "Explore Nisargadhama Bamboo Forest and Namdroling Golden Temple.",
+        "evening": "Shop for Coorg honey, pepper, and cardamom.",
+        "tip": "Carry a change of clothes if stepping into the river at Dubare."
+      },
+      {
+        "day": 3,
+        "title": "Talacauvery & Return",
+        "morning": "Visit Talacauvery and Bhagamandala Triveni Sangama.",
+        "afternoon": "Begin your return journey.",
+        "evening": "Arrive home.",
+        "tip": "Dress modestly when visiting temples and monasteries."
+      }
+    ]
+  },
+  {
+    "id": "mysuru-royal-heritage",
+    "title": "Mysuru Royal Heritage Weekend",
+    "destination": {
+      "name": "Mysuru, Karnataka",
+      "lat": 12.2958,
+      "lng": 76.6394
+    },
+    "days": 2,
+    "budgetLevel": "Budget",
+    "tagline": "Palace illumination, Chamundi Hills, and Brindavan Gardens.",
+    "highlights": ["Mysore Palace", "Chamundi Hill", "Mysore Zoo", "Brindavan Gardens"],
+    "dayPlans": [
+      {
+        "day": 1,
+        "title": "Palaces & Zoo",
+        "morning": "Visit Sri Chamarajendra Zoological Gardens (Mysore Zoo).",
+        "afternoon": "Tour the grand Mysore Palace and Devaraja Market.",
+        "evening": "See the Palace illuminated (Sundays & holidays) and enjoy Mysore Pak.",
+        "tip": "Keep footwear safely at the palace counter and carry cash for small stalls."
+      },
+      {
+        "day": 2,
+        "title": "Chamundi Hills & Gardens",
+        "morning": "Climb or drive up Chamundi Hill for Chamundeshwari Temple views.",
+        "afternoon": "Visit St. Philomena's Cathedral and Railway Museum.",
+        "evening": "End with the musical fountain at Brindavan Gardens before departing.",
+        "tip": "Reach Brindavan Gardens by 5:30 PM to avoid evening queues."
+      }
+    ]
+  },
+  {
+    "id": "hampi-boulder-ruins",
+    "title": "Hampi UNESCO Heritage & Coracle Ride",
+    "destination": {
+      "name": "Hampi, Karnataka",
+      "lat": 15.335,
+      "lng": 76.46
+    },
+    "days": 3,
+    "budgetLevel": "Budget",
+    "tagline": "Vijayanagara stone chariots, Tungabhadra river, and sunset hills.",
+    "highlights": ["Vittala Temple", "Virupaksha Temple", "Matanga Hill", "Lotus Mahal"],
+    "dayPlans": [
+      {
+        "day": 1,
+        "title": "Sacred Center & River",
+        "morning": "Explore Virupaksha Temple and Hemakuta Hill.",
+        "afternoon": "Walk through Krishna Temple and Lakshmi Narasimha statue.",
+        "evening": "Climb Matanga Hill for a 360-degree sunset over the ruins.",
+        "tip": "Wear breathable cottons and carry at least 2 litres of water."
+      },
+      {
+        "day": 2,
+        "title": "Stone Chariot & Royal Enclosure",
+        "morning": "Visit Vittala Temple and see the iconic Stone Chariot.",
+        "afternoon": "Tour the Royal Enclosure, Lotus Mahal, and Elephant Stables.",
+        "evening": "Enjoy a coracle ride on the Tungabhadra River.",
+        "tip": "Rent a bicycle or scooter to cover the spread-out ruins easily."
+      },
+      {
+        "day": 3,
+        "title": "Anjanadri & Return",
+        "morning": "Climb Anjanadri Hill across the river for sunrise.",
+        "afternoon": "Have lunch at a riverside cafe and depart.",
+        "evening": "Return journey.",
+        "tip": "Start Anjanadri steps before 6:00 AM to avoid harsh midday sun."
+      }
+    ]
+  },
+  {
+    "id": "goa-beaches-forts",
+    "title": "Goa Beaches, Forts & Old Churches",
+    "destination": {
+      "name": "Panaji, Goa",
+      "lat": 15.4909,
+      "lng": 73.8278
+    },
+    "days": 4,
+    "budgetLevel": "Standard",
+    "tagline": "Aguada Fort, Baga-Calangute coast, Fontainhas, and South Goa coves.",
+    "highlights": ["Fort Aguada", "Basilica of Bom Jesus", "Fontainhas", "Palolem Beach"],
+    "dayPlans": [
+      {
+        "day": 1,
+        "title": "North Goa Forts & Coast",
+        "morning": "Arrive and rent a scooter; visit Fort Aguada lighthouse.",
+        "afternoon": "Relax at Candolim and Calangute beaches.",
+        "evening": "Dinner by Baga or Anjuna cliffside.",
+        "tip": "Always carry your driving licence and wear helmets on rented scooters."
+      },
+      {
+        "day": 2,
+        "title": "Old Goa & Panaji Heritage",
+        "morning": "Visit Basilica of Bom Jesus and Se Cathedral in Old Goa.",
+        "afternoon": "Walk through colourful Fontainhas Latin Quarter in Panaji.",
+        "evening": "Mandovi riverfront sunset stroll.",
+        "tip": "Churches have quiet hours and modest dress guidelines."
+      },
+      {
+        "day": 3,
+        "title": "South Goa Serenity",
+        "morning": "Drive south to Colva and Cabo de Rama Fort.",
+        "afternoon": "Kayak or relax at Palolem Beach.",
+        "evening": "Watch sunset at Agonda Beach.",
+        "tip": "South Goa is quieter and ideal for a relaxed beach afternoon."
+      },
+      {
+        "day": 4,
+        "title": "Local Markets & Return",
+        "morning": "Pick up cashews and Goan spices at Mapusa or Panaji market.",
+        "afternoon": "Return rented vehicle and board return transport.",
+        "evening": "Return journey.",
+        "tip": "Keep buffer time for traffic near Panaji bridges."
+      }
+    ]
+  },
+  {
+    "id": "ooty-nilgiri-hills",
+    "title": "Ooty & Coonoor Nilgiri Toy Train",
+    "destination": {
+      "name": "Ooty, Tamil Nadu",
+      "lat": 11.4102,
+      "lng": 76.695
+    },
+    "days": 3,
+    "budgetLevel": "Standard",
+    "tagline": "Botanical gardens, Doddabetta Peak, tea estates, and Nilgiri mountain rail.",
+    "highlights": ["Ooty Botanical Garden", "Doddabetta Peak", "Ooty Lake", "Coonoor Tea Estates"],
+    "dayPlans": [
+      {
+        "day": 1,
+        "title": "Gardens & Ooty Lake",
+        "morning": "Arrive in Ooty and visit Government Botanical Garden.",
+        "afternoon": "Boating at Ooty Lake and walk through Rose Garden.",
+        "evening": "Try homemade Ooty chocolates on Charring Cross.",
+        "tip": "Pack warm layers; temperatures drop below 15°C at night."
+      },
+      {
+        "day": 2,
+        "title": "Doddabetta & Coonoor",
+        "morning": "Visit Doddabetta Peak and Tea Factory Museum.",
+        "afternoon": "Ride the Nilgiri Mountain Railway to Coonoor and visit Sim's Park.",
+        "evening": "Return to Ooty via scenic tea-estate roads.",
+        "tip": "Book Nilgiri Toy Train tickets in advance on IRCTC."
+      },
+      {
+        "day": 3,
+        "title": "Pykara Falls & Departure",
+        "morning": "Visit Pykara Lake and Pine Forest.",
+        "afternoon": "Start the drive back down the ghat roads.",
+        "evening": "Return journey.",
+        "tip": "Use low gear while descending steep Nilgiri hairpins."
+      }
+    ]
+  }
+]
